@@ -40,7 +40,6 @@
 
 ## [PROJECTS](https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=26&color=FFFFFF&background=00000000&width=400&height=36&duration=2500&pause=0&repeat=false&lines=PROJECTS)
 
-[#-projects]
 
 **[DocMind](https://github.com/Srishti233/DocMind)** · local, CPU-only multi-document RAG with cited answers  
 **[Aegis](https://github.com/Srishti233/Aegis)** · firewall for LLM apps: blocks prompt injection, redacts PII  
